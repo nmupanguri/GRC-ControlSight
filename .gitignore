@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+*.ipynb
+.DS_Store
+*.log
+reports/
+!reports/.gitkeep
